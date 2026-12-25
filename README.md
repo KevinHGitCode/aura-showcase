@@ -41,10 +41,13 @@ Aura digitizes the whole flow, with evidence and real-time statistics:
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Event detail with its QR code](screenshots/evento.png) | ![Attendee check-in](screenshots/registro.png) |
-| *Each event generates its own QR to download and share.* | *The attendee checks in with their ID number and accepts the data-processing terms.* |
+![Aura landing page with an event and the check-in screen](screenshots/inicio.png)
+
+*Public landing page; presentation mode shows the event with large type for projecting the code.*
+
+![Three steps of the attendee check-in on a phone](screenshots/registro.png)
+
+*The attendee types an ID number, confirms the profile and is registered, all from their own phone.*
 
 ![Attendance statistics](screenshots/est-asistencias.png)
 

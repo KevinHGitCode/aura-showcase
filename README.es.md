@@ -35,10 +35,13 @@ Aura digitaliza todo el flujo, con evidencia y estadísticas en tiempo real:
 
 ## Capturas
 
-| | |
-|---|---|
-| ![Detalle de un evento con su código QR](screenshots/evento.png) | ![Registro del asistente](screenshots/registro.png) |
-| *El evento genera su QR para descargar y compartir.* | *El asistente se registra con su documento y acepta el tratamiento de datos.* |
+![Portada de Aura con un evento y la pantalla de registro](screenshots/inicio.png)
+
+*Portada pública; el modo presentación muestra el evento con letras grandes para proyectar el código.*
+
+![Tres pasos del registro del asistente en el celular](screenshots/registro.png)
+
+*El asistente escribe su documento, confirma su perfil y queda registrado, todo desde su celular.*
 
 ![Estadísticas por asistencias](screenshots/est-asistencias.png)
 
